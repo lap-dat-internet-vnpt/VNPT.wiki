@@ -34,12 +34,11 @@ Gói cước FiberVNN VIP dành cho các Công ty lớn
 
 Các bài viết liên quan:
 
-Gía cước gia đình siêu tiết kiệm
+[Gói cước gia đình siêu tiết kiệm](http://18001166.vn/dich-vu/goi-cuoc-gia-dinh-vnpt-sieu-tiet-kiem-341.html)
 
-Gói cước văn phòng Data tiết kiệm đến 60-70%
+[Gói cước văn phòng Data tiết kiệm đến 60-70%](http://18001166.vn/chinh-sach-uu-dai/uu-dai-goi-cuoc-van-phong-data-cua-vnpt-306.html)
 
-Ưu đãi cho khách hàng Vinaphone trả sau
-
+[Ưu đãi cho khách hàng Vinaphone trả sau](http://18001166.vn/chinh-sach-uu-dai/dich-vu-vinaphone-tra-sau-c23.html)
 
 KHÁCH HÀNG LIÊN HỆ:
 
