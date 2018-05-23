@@ -4,12 +4,14 @@ Vinaphone - Mạng điện thoại di động uy tín và lớn nhất tại Vi�
 
 
 Ưu điểm khi hòa mạng mới [Vinaphone trả sau: ](http://www.18001166.vn/chinh-sach-uu-dai/goi-cuoc-vinaphone-tra-sau-danh-cho-khach-hang-ca-nhan-119.html)
+
 Thủ tục đơn giản.
 Thanh toán cước 1 lần/ tháng.
 Khách thanh toán dễ dàng tại nhà qua thẻ cào hoặc qua thẻ ngân hàng.
 Thanh toán  cước thấp hơn 40% so với dịch vụ Vina trả trước
 Sử dụng một số dịch vụ tiện ích miễn phí, tích lũy điểm có thưởng, nhận quà tặng sinh nhật hàng năm.
 Khách có thể lựa chọn những gói cước ưu đãi phù hợp với mình.
+
 Thủ tục khi đăng ký hòa mạng mới Vinaphone trả sau :
 
 Cá nhân :
@@ -33,7 +35,9 @@ Doanh nghiệp:
 Các gói dịch vụ hiện đang ưu đãi cho khách hàng khi sử dụng [Vinaphone trả sau](http://www.18001166.vn/chinh-sach-uu-dai/goi-cuoc-vinaphone-tra-sau-danh-cho-khach-hang-ca-nhan-119.html)
 
 [Ưu đãi Vinaphone trả sau cho khách hàng cá nhân](http://www.18001166.vn/chinh-sach-uu-dai/goi-cuoc-vinaphone-tra-sau-danh-cho-khach-hang-ca-nhan-119.html)
+
 [Ưu đãi Vinaphone trả sau cho khách hàng doanh nghiệp](http://www.18001166.vn/chinh-sach-uu-dai/goi-cuoc-vinaphone-tra-sau-danh-cho-khach-hang-doanh-nghiep-120.html)
+
 [Ưu đãi cước siêu khủng gói VD89, VD129, VD149](http://www.18001166.vn/chinh-sach-uu-dai/uu-dai-khung-sim-vinaphone-tra-sau-cac-goi-cuoc-vd89-vd129-vd149-343.html)
 
 KHÁCH HÀNG LIÊN HỆ: 
